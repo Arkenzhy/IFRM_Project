@@ -365,7 +365,7 @@ textarea:focus{outline:3px solid var(--yel);outline-offset:1px}
   </form>
 </div>
 <header>
-  <h1>Inventory Raw Material - IFRM Management</h1>
+  <h1>Sistem Internal Report - IFRM Section</h1>
   <p>No Delay, No Shortage &amp; No Excess.</p>
   <div id="who"><span id="whoTxt"></span><button type="button" id="btnLogout">Keluar</button></div>
   <div class="tabs"><button type="button" id="tabHome" class="on">Home</button><button type="button" id="tabMaster">Master Material</button><button type="button" id="tabFifo">Label FIFO IRM</button><button type="button" id="tabSop">SOP / IK</button></div>
@@ -1113,10 +1113,10 @@ function fPrint(pdf){
 /* Isi halaman Home bisa diubah di objek HOME ini: teks, nama, jabatan, tugas, dan langkah proses.
    Daftar customer, supplier, dan process location di bagian Cakupan otomatis mengikuti pilihan di Master Material. */
 var HOME={
-  eyebrow:"Inventory Raw Material · IFRM Management",
+  eyebrow:"Sistem Internal Report",
   title:"IFRM Section",
   tagline:"No Delay, No Shortage & No Excess.",
-  intro:"IFRM Section mengelola raw material mulai dari penerimaan, penyimpanan, hingga suplai ke proses produksi dengan prinsip FIFO, supaya material selalu tersedia tepat waktu, tepat jumlah, dan tidak menumpuk.",
+  intro:"IFRM Section mengelola raw material mulai dari penerimaan, penyimpanan, hingga supply ke proses produksi dengan prinsip FIFO, supaya material selalu tersedia tepat waktu, tepat jumlah, dan tidak menumpuk.",
   principles:[
     {t:"No Delay",d:"Material tersedia tepat waktu sesuai jadwal produksi. Tidak ada proses yang menunggu material."},
     {t:"No Shortage",d:"Stok aman dan akurat. Kekurangan material terdeteksi lebih awal lewat data master dan stock control."},
@@ -1127,12 +1127,12 @@ var HOME={
       {name:"Ridwan Yusuf",role:"Section Head",kids:[
         {name:"Muhammad Alamsyah",role:"Foreman",kids:[
           {role:"Administrasi",dv:1,kids:[
-            {role:"Staff MRP (Material Plan)",names:["M. Hilal","Agus Y.","Wahyuseto"]},
-            {role:"Admin & Stock Control",names:["M. Ibnu Hajar","Agung Budi"]}
+            {role:"Staff MRP (Material Plan)",names:["M. Hilal Alif","Agus Yudiyanto.","Wahyu Seto Saputra"]},
+            {role:"Admin & Stock Control",names:["M. Ramadhan Ibnu Hajar","Agung Budi Prasetyo"]}
           ]},
           {role:"Operasional",dv:1,kids:[
-            {role:"Forklift Incoming",names:["Rendy A.","M. Wiam","Miftahudin"]},
-            {role:"Machine Shearing",names:["Raihan M.","Tri Agus"]},
+            {role:"Forklift Incoming",names:["Rendy Ahmad.","M. Wiam Wafa","Miftahudin"]},
+            {role:"Machine Shearing",names:["Raihan Maulana","Tri Agus"]},
             {role:"Store CKD",names:["Habiburohman"]}
           ]}
         ]}
